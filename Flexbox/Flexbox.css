@@ -1,0 +1,19 @@
+.container{
+ display:flex;
+ justify-container: sapce-between;
+ height: 200px;
+ width: 800px;
+ border : 1px solid black;
+
+}
+.item{
+background-color: Lightblue;
+width:100px;
+height: 100px;
+margin: 10px;
+
+
+
+
+
+}
